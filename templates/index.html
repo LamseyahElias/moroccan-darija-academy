@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Moroccan Darija Academy — Learn Moroccan Arabic</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=EB+Garamond:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-arabic">م</span>
+        <span class="logo-text">Moroccan Darija Academy</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#book">The Book</a></li>
+        <li><a href="#curriculum">Curriculum</a></li>
+        <li><a href="#sessions">Sessions</a></li>
+        <li><a href="#community">Community</a></li>
+        <li><a href="#book" class="btn-nav">Get the Book</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-ornament">✦ ✦ ✦</div>
+      <p class="hero-tag">Est. 2026 · Morocco</p>
+      <h1>Speak the Language<br/><em>of Morocco</em></h1>
+      <div class="hero-divider">
+        <span></span><span class="diamond">◆</span><span></span>
+      </div>
+      <p class="hero-sub">Darija — the living Arabic of the streets, the souks, and the medinas. Taught with the culture that breathes life into every word.</p>
+      <div class="hero-btns">
+        <a href="#book" class="btn-primary">Get the Book</a>
+        <a href="#curriculum" class="btn-ghost">Explore Curriculum</a>
+      </div>
+      <div class="hero-phrase-block">
+        <span class="darija-word">مرحبا بيك</span>
+        <span class="darija-latin">Merhba bik</span>
+        <span class="darija-meaning">"Welcome" — the first word you'll mean it</span>
+      </div>
+    </div>
+    <div class="hero-scroll">scroll ↓</div>
+  </section>
+
+  <!-- FLASH MESSAGES -->
+  {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+      <div class="flash-container">
+        {% for category, message in messages %}
+          <div class="flash flash-{{ category }}">{{ message }}</div>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endwith %}
+
+  <!-- STRIP BANNER -->
+  <div class="strip-banner">
+    <div class="strip-inner">
+      <span>MOROCCAN DARIJA</span>
+      <span class="strip-dot">◆</span>
+      <span>LANGUAGE & CULTURE</span>
+      <span class="strip-dot">◆</span>
+      <span>BEGINNER TO ADVANCED</span>
+      <span class="strip-dot">◆</span>
+      <span>LIVE SESSIONS</span>
+      <span class="strip-dot">◆</span>
+      <span>COMMUNITY</span>
+      <span class="strip-dot">◆</span>
+      <span>MOROCCAN DARIJA</span>
+      <span class="strip-dot">◆</span>
+      <span>LANGUAGE & CULTURE</span>
+      <span class="strip-dot">◆</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-block">
+          <div class="about-image-frame">
+            <div class="about-image-placeholder">
+              <div class="image-pattern"></div>
+              <div class="image-label">
+                <span class="arabic-big">المغرب</span>
+                <span>Al-Maghrib</span>
+              </div>
+            </div>
+            <div class="image-caption">The Kingdom of Morocco</div>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-tag">The Academy</span>
+          <h2>More than a language.<br/><em>A whole world.</em></h2>
+          <div class="text-ornament">— ◆ —</div>
+          <p>Forty million people speak Moroccan Darija. Almost no one teaches it properly. Every existing course teaches Modern Standard Arabic — a formal language Moroccans barely use in daily life.</p>
+          <p>The <strong>Moroccan Darija Academy</strong> was built to change that. Every lesson is rooted in real speech and the culture behind it — from the haggling rituals of the souk to the storytelling circles of Jemaa el-Fnaa.</p>
+          <p class="about-founder-line">Founded by <strong>Elias Lamseyah</strong> — native speaker, cultural guide, your instructor.</p>
+          <div class="about-stats">
+            <div class="stat"><span>12</span><em>Modules</em></div>
+            <div class="stat-divider">|</div>
+            <div class="stat"><span>3</span><em>Levels</em></div>
+            <div class="stat-divider">|</div>
+            <div class="stat"><span>9+</span><em>Months</em></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK -->
+  <section class="book" id="book">
+    <div class="book-bg-pattern"></div>
+    <div class="container">
+      <div class="book-header">
+        <span class="section-tag light">The Textbook</span>
+        <h2>Speak Moroccan<br/><em>Your Complete Guide to Darija & Culture</em></h2>
+        <div class="hero-divider light">
+          <span></span><span class="diamond">◆</span><span></span>
+        </div>
+      </div>
+      <div class="book-grid">
+        <div class="book-cover-wrap">
+          <div class="book-3d">
+            <div class="book-spine-3d"></div>
+            <div class="book-face">
+              <div class="book-face-pattern"></div>
+              <div class="book-face-content">
+                <div class="book-face-ornament">✦</div>
+                <h3>Speak<br/>Moroccan</h3>
+                <p>Your Complete Guide to<br/>Darija & Culture</p>
+                <div class="book-line"></div>
+                <span class="book-author-name">Elias Lamseyah</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="book-details">
+          <p class="book-intro">One book. One voice. Everything you need to go from zero to genuine conversation — with the cultural fluency to back it up.</p>
+          <ul class="book-features">
+            <li><span>I.</span> 12 structured modules, Beginner through Advanced</li>
+            <li><span>II.</span> Real conversational phrases — not textbook Arabic</li>
+            <li><span>III.</span> Cultural insights woven into every chapter</li>
+            <li><span>IV.</span> Grammar explained in plain English</li>
+            <li><span>V.</span> Monthly live sessions with Elias included</li>
+            <li><span>VI.</span> Access to the private learner community</li>
+          </ul>
+          <div class="book-price-block">
+            <div class="price-tag">
+              <span class="price-amount">$29</span>
+              <span class="price-desc">One-time · Instant PDF</span>
+            </div>
+            <a href="/buy" class="btn-primary">Purchase the Book →</a>
+          </div>
+          <p class="secure-note">🔒 Secure checkout · Instant delivery to your inbox</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE BREAK -->
+  <section class="quote-break">
+    <div class="container">
+      <blockquote>
+        <span class="quote-mark">"</span>
+        <p>A language is a dialect with an army and a navy. Darija has something better — it has forty million people who live it every day.</p>
+        <cite>— Moroccan Darija Academy</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- CURRICULUM -->
+  <section class="curriculum" id="curriculum">
+    <div class="container">
+      <span class="section-tag">What You'll Learn</span>
+      <h2 class="section-title">A structured path<br/><em>from zero to fluency</em></h2>
+      <div class="text-ornament">— ◆ —</div>
+      <div class="levels-grid">
+        <div class="level-card">
+          <div class="level-number">01</div>
+          <h3>Beginner</h3>
+          <p class="level-sub">Modules 1–4 · 3 months</p>
+          <div class="level-line"></div>
+          <ul>
+            <li>Greetings & introductions</li>
+            <li>Numbers, days, time</li>
+            <li>Shopping & travel phrases</li>
+            <li>Moroccan hospitality & etiquette</li>
+            <li>Basic grammar & sentence structure</li>
+          </ul>
+        </div>
+        <div class="level-card featured">
+          <div class="level-badge">Most Popular</div>
+          <div class="level-number">02</div>
+          <h3>Intermediate</h3>
+          <p class="level-sub">Modules 5–8 · 3 months</p>
+          <div class="level-line"></div>
+          <ul>
+            <li>Food, cuisine vocabulary</li>
+            <li>Expressing opinions & preferences</li>
+            <li>Moroccan festivals & celebrations</li>
+            <li>Storytelling & proverbs</li>
+            <li>Conversational fluency</li>
+          </ul>
+        </div>
+        <div class="level-card">
+          <div class="level-number">03</div>
+          <h3>Advanced</h3>
+          <p class="level-sub">Modules 9–12 · 3 months</p>
+          <div class="level-line"></div>
+          <ul>
+            <li>Emotions & complex expressions</li>
+            <li>Business & professional Darija</li>
+            <li>Moroccan history & culture debates</li>
+            <li>Modern slang & real-world scenarios</li>
+            <li>Advanced storytelling</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIVE SESSIONS -->
+  <section class="sessions" id="sessions">
+    <div class="container">
+      <div class="sessions-grid">
+        <div class="sessions-text">
+          <span class="section-tag">Live Learning</span>
+          <h2>Monthly sessions.<br/><em>Real conversation.</em></h2>
+          <div class="text-ornament left">— ◆ —</div>
+          <p>Every book purchase includes access to monthly live classes — led by Elias himself. This is where the language comes alive: real pronunciation, real questions, real Morocco.</p>
+          <ul class="sessions-list">
+            <li>🎙 Live conversation practice</li>
+            <li>🎭 Cultural storytelling nights</li>
+            <li>🍵 Themed sessions (Moroccan food, music, history)</li>
+            <li>❓ Open Q&A with Elias</li>
+          </ul>
+          <a href="#book" class="btn-primary">Included with the Book →</a>
+        </div>
+        <div class="sessions-visual">
+          <div class="sessions-card">
+            <div class="sessions-card-pattern"></div>
+            <div class="sessions-card-content">
+              <span class="sessions-label">NEXT SESSION</span>
+              <p class="sessions-topic">Moroccan Food Vocabulary</p>
+              <p class="sessions-desc">Learn the words behind tagine, mint tea, and the culture of the Moroccan table.</p>
+              <div class="sessions-arabic">الكُسكُس</div>
+              <span class="sessions-translation">couscous — more than just a dish</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY -->
+  <section class="community" id="community">
+    <div class="container">
+      <span class="section-tag center">The Community</span>
+      <h2 class="section-title center">You won't learn alone.</h2>
+      <div class="text-ornament center">— ◆ —</div>
+      <p class="section-sub center">A global community of Darija learners — practicing together, sharing discoveries, and celebrating Moroccan culture. Free for all book owners.</p>
+      <div class="perks-grid">
+        <div class="perk-item">
+          <span class="perk-icon">💬</span>
+          <h4>Daily Practice</h4>
+          <p>Channels for grammar help, cultural facts, and daily challenges.</p>
+        </div>
+        <div class="perk-item">
+          <span class="perk-icon">🌍</span>
+          <h4>Global Learners</h4>
+          <p>Connect with people from every continent learning Morocco's language.</p>
+        </div>
+        <div class="perk-item">
+          <span class="perk-icon">🏆</span>
+          <h4>Recognition</h4>
+          <p>Badges, milestones, and a Learner of the Month spotlight.</p>
+        </div>
+        <div class="perk-item">
+          <span class="perk-icon">🎪</span>
+          <h4>Cultural Events</h4>
+          <p>Virtual cooking classes, storytelling nights, Moroccan holiday celebrations.</p>
+        </div>
+      </div>
+      <div class="subscribe-box">
+        <div class="subscribe-ornament">✦</div>
+        <h3>Join the mailing list</h3>
+        <p>Be first to know about new content, live session dates, and launch news.</p>
+        <form action="/subscribe" method="POST" class="subscribe-form">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your name" required/>
+            <input type="email" name="email" placeholder="Your email address" required/>
+            <button type="submit" class="btn-primary">Join →</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-pattern"></div>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">
+          <span class="logo-arabic footer-arabic">م</span>
+          <span>Moroccan Darija Academy</span>
+        </div>
+        <div class="footer-divider"><span class="diamond">◆</span></div>
+        <p class="footer-tagline">Teaching the world to speak Morocco — one word at a time.</p>
+        <nav class="footer-nav">
+          <a href="#about">About</a>
+          <a href="#book">The Book</a>
+          <a href="#curriculum">Curriculum</a>
+          <a href="#sessions">Sessions</a>
+          <a href="#community">Community</a>
+        </nav>
+        <p class="footer-copy">© 2026 Moroccan Darija Academy · Founded by Elias Lamseyah · All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
